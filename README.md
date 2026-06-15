@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Venkata Rao 👋
 
-<!--
-**venkatarao-azure/venkatarao-azure** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Azure Support Engineer | Azure Administrator (AZ-104)
 
-Here are some ideas to get you started:
+Experienced IT Infrastructure and Azure Support Engineer with 5+ years of experience in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Microsoft Azure
+* Microsoft Entra ID
+* Active Directory
+* Windows Server Administration
+* Azure Virtual Machines
+* Azure Storage
+* Azure Networking
+* RBAC
+* Azure Key Vault
+* PowerShell
+* Incident Management
+
+### Certifications
+
+✔ Microsoft Azure Administrator Associate (AZ-104)
+
+✔ Microsoft Azure Fundamentals (AZ-900)
+
+✔ Google IT Support Professional
+
+### Currently Learning
+
+* Azure Monitoring
+* PowerShell Automation
+* Identity & Access Management
+* Cloud Security
+
+### Contact
+
+Email: [venkatraon272@gmail.com](mailto:venkatraon272@gmail.com)
+
+LinkedIn: https://www.linkedin.com/in/venkata-rao-477a993a9
